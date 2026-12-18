@@ -14,4 +14,3 @@ function Start-Bishojet_AS_IT_Support {
 }
 
 Start-Bishojet_AS_IT_Support
-
